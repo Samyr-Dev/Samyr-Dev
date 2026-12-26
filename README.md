@@ -3,8 +3,8 @@
 
 ## **Desenvolvedor de Software**
 
-🎓 Samyr Silva Tertuliano Deusdará -  20 anos  
-📍 Goiânia - GO | 6º período de Engenharia de Software  
+🎓 Samyr Silva Tertuliano Deusdará -  21 anos  
+📍 Goiânia - GO | 7º período de Engenharia de Software  
 🚀 Buscando aprender, crescer e contribuir em projetos concretos.
 
 ---
